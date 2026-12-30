@@ -79,7 +79,7 @@ input[type=range]{width:100%;margin:8px 0 0;accent-color:var(--blue);height:28px
 .early{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1.576fr);gap:24px;margin-top:44px}
 .early img,.boards img{border-radius:8px}
 .boards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
-.wide-v{display:block;width:100%;height:auto;margin-top:44px;background:#000}
+
 .awards{background:var(--panel)}
 .awards .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px 80px;align-items:start}
 .awards img{border-radius:8px}
@@ -170,8 +170,11 @@ dialog::backdrop{background:rgba(4,8,14,.7)}
 .life .log>div{display:block;padding:20px 0}
 .life h3+p{margin-top:4px}
 #awards{border-bottom:1px solid var(--line)}
-.wide-v{margin-top:0}
 .gap{margin-top:64px}
+.how{font-size:1.6rem}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;margin:26px 0 22px}
+.steps img{border-radius:8px}
+.steps p{margin-top:10px}
 @media(max-width:980px){
 #menu{display:grid}
 header .home{display:block!important}
@@ -185,6 +188,7 @@ header nav a[aria-current]{color:var(--blue)}
 .now>div,.now>div+div{border-left:0;padding:20px 0}
 .now>div+div{border-top:1px solid var(--line)}
 .duo{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr;gap:20px 14px}
 .facts{grid-template-columns:1fr;gap:16px}
 }
 </style>
@@ -234,7 +238,17 @@ header nav a[aria-current]{color:var(--blue)}
 <div><dt>Power</dt><dd>7.4 V battery with voltage and current sensing</dd></div>
 </dl></div>
 
-<div class="gap"><figure><video class="shot wide-v" controls playsinline preload="none" poster="delx-assembly-poster.webp" width="1280" height="720" aria-label="Del-X CubeSat assembly animation"><source src="delx-assembly.mp4" type="video/mp4"></video><figcaption>3D animation. The solar panels and the view from orbit are concepts.</figcaption></figure></div>
+<figure class="gap"><img class="shot" src="delx-assembly-poster.webp" width="1440" height="810" loading="lazy" alt="Labelled exploded view of the Del-X CubeSat showing antennas, sensor board, power board and battery"><figcaption>What is inside Del-X.</figcaption></figure>
+<h3 class="gap how">How it goes together</h3>
+<ol class="steps">
+<li><img src="delx-step-parts.webp" width="900" height="600" loading="lazy" alt="All parts of the Del-X CubeSat laid out before assembly"><p>Every part, laid out</p></li>
+<li><img src="delx-step-battery.webp" width="900" height="600" loading="lazy" alt="Battery in the Del-X bottom frame"><p>The battery sits in the bottom frame</p></li>
+<li><img src="delx-step-power.webp" width="900" height="600" loading="lazy" alt="Del-X power board mounted above the battery"><p>The power board goes above it</p></li>
+<li><img src="delx-step-sensors.webp" width="900" height="600" loading="lazy" alt="Del-X sensor board stacked on the power board"><p>The sensor board plugs in on top</p></li>
+<li><img src="delx-step-plates.webp" width="900" height="600" loading="lazy" alt="Orange side plates holding the Del-X frame together"><p>Side plates lock the stack together</p></li>
+<li><img src="delx-step-closed.webp" width="900" height="600" loading="lazy" alt="Closed Del-X CubeSat with folded antennas"><p>Walls and antennas close it up</p></li>
+</ol>
+<p class="dim">These pictures are 3D renders.</p>
 </div></section>
 
 <section id="projects" data-nav="projects"><div class="wrap"><h2>Projects</h2>
