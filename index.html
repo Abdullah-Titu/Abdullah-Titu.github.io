@@ -52,7 +52,7 @@ nav{display:flex;gap:clamp(14px,2.4vw,34px)}
 .btn.main{background:var(--btn);border-color:var(--btn);color:#fff}
 .btn:hover{border-color:var(--blue);color:inherit}
 .btn.main:hover{color:#fff}
-.me{-webkit-mask-image:linear-gradient(#000 72%,transparent 99%);mask-image:linear-gradient(#000 72%,transparent 99%);filter:brightness(.93) contrast(1.03);align-self:end;max-width:600px;justify-self:center}
+.me{-webkit-mask-image:linear-gradient(#000 72%,transparent 99%);mask-image:linear-gradient(#000 72%,transparent 99%);align-self:end;max-width:600px;justify-self:center}
 .proof{border-bottom:1px solid var(--line);background:var(--panel)}
 .proof .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
 .proof .wrap>div{padding:24px 28px 24px 0}
@@ -61,10 +61,6 @@ section{padding-block:clamp(56px,7vw,92px)}
 .awards,#work,.awards+section{border-top:1px solid var(--line)}
 .intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 64px;align-items:end}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0 48px;align-items:center;margin-top:20px}
-#viewer{height:clamp(420px,66vh,660px);cursor:grab;display:grid;place-items:center;color:var(--dim);overflow:hidden}
-#viewer:active{cursor:grabbing}
-#viewer canvas{display:block}
-#viewer img{width:100%;height:100%;object-fit:contain}
 .ends{display:flex;justify-content:space-between;font-size:.98rem}
 .pull{display:block;max-width:420px;margin:0 auto;text-align:center}
 input[type=range]{width:100%;margin:8px 0 0;accent-color:var(--blue);height:28px}
@@ -107,7 +103,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 .proof .wrap{grid-template-columns:1fr}
 .proof .wrap>div,.proof .wrap>div+div{padding:18px 0;border-left:0}
 .proof .wrap>div+div{border-top:1px solid var(--line)}
-#viewer{height:400px}
 .stage{gap:36px}
 header .home{display:none}
 header .wrap nav{width:100%;justify-content:space-between}
@@ -173,6 +168,10 @@ dialog::backdrop{background:rgba(4,8,14,.7)}
 #awards{border-bottom:1px solid var(--line)}
 .gap{margin-top:64px}
 .how{font-size:1.6rem}
+#apart-view{display:block;width:100%;height:auto;margin-top:36px;background:#0a0f18;touch-action:pan-y;cursor:ew-resize}
+.pull{margin-top:14px;max-width:560px}
+.spec.row{display:grid;grid-template-columns:1.15fr .8fr .8fr .8fr 1.6fr;gap:0 28px;margin-top:44px}
+.spec.row>div{border-bottom:0}
 .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;margin:26px 0 22px}
 .steps img{border-radius:8px}
 .steps p{margin-top:10px}
@@ -190,6 +189,7 @@ header nav a[aria-current]{color:var(--blue)}
 .now>div+div{border-top:1px solid var(--line)}
 .duo{grid-template-columns:1fr}
 .steps{grid-template-columns:1fr 1fr;gap:20px 14px}
+.spec.row{grid-template-columns:1fr 1fr}
 .facts{grid-template-columns:1fr;gap:16px}
 }
 </style>
@@ -208,7 +208,7 @@ header nav a[aria-current]{color:var(--blue)}
 <p class="lead">NanoSat developer and 3D printing expert in Bangladesh. I design small satellites, build them, and write the software that tracks them. I also go by Abdullah Titu.</p>
 <div class="actions"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/Abdullah-Titu" rel="me">GitHub</a><a class="btn" href="https://www.linkedin.com/in/abdullahtitu" rel="me">LinkedIn</a></div>
 </div>
-<img class="me" fetchpriority="high" src="portrait-v2.webp" srcset="portrait-v2-560.webp 560w, portrait-v2.webp 1085w" sizes="(max-width:860px) 400px, 540px" width="1085" height="1400" alt="Mohammad Abdullah Al Titu (Abdullah Titu), NanoSat developer from Bangladesh">
+<img class="me" fetchpriority="high" src="portrait-v3.webp" srcset="portrait-v3-560.webp 560w, portrait-v3.webp 1085w" sizes="(max-width:860px) 400px, 540px" width="1085" height="1400" alt="Mohammad Abdullah Al Titu (Abdullah Titu), NanoSat developer from Bangladesh">
 </div></div>
 <div class="proof"><div class="wrap">
 <div><p class="big">International gold, 2025</p><p class="dim">International Robot Olympiad, Australia</p></div>
@@ -217,39 +217,44 @@ header nav a[aria-current]{color:var(--blue)}
 </div></div>
 
 
-<section id="about" data-nav="about"><div class="wrap"><div class="about"><h2>My first Arduino was a prize</h2>
-<div><p class="first">I grew up in a village in Bangladesh, where robotics labs were out of reach. I won my first Arduino Uno in a competition, then taught myself electronics, programming and mechanical design.</p>
-<p>I learned to build with whatever I had. When I had no 3D printer for a robot chassis, I cut one from PVC board. Later I moved on to satellites. FavSat grew into Del-X, a CubeSat prototype that fits a computer, radio, navigation and environmental sensors into a frame 100 mm wide.</p>
-<p>I mentor the Bangladesh Robot Olympiad international team and teach students robotics, programming and space technology. I also run DelX 3D, where I turn ideas into working prototypes. I studied at Government Ananda Mohan College, Mymensingh.</p>
-<p>I want to work in aerospace engineering, on spacecraft and intelligent robots, and make that path easier for students who start where I did.</p></div></div>
+<section id="about" data-nav="about"><div class="wrap"><div class="about"><h2>About me</h2>
+<div><p class="first">I am a robotics engineer, aerospace enthusiast, International Robot Olympiad gold medalist and STEM mentor from Bangladesh. My journey in engineering began with limited resources but an endless curiosity about how things work.</p>
+<p>Growing up in a village where access to robotics facilities was scarce, I taught myself electronics, programming and mechanical design, often building solutions with whatever materials were available.</p>
+<p>My passion for engineering has led to international recognition, including a gold medal in the Creative Category at the 27th International Robot Olympiad 2025. I have also earned national recognition at the World Robot Olympiad Bangladesh and the National Science and Technology Week.</p>
+<p>Beyond competitions, I pursue independent engineering projects, particularly in satellite technology and embedded systems. I am developing Del-X, formerly FavSat 2.0, an experimental CubeSat platform that brings together microcontrollers, wireless telemetry, navigation and environmental sensors.</p>
+<p>I mentor the Bangladesh Robot Olympiad international team in robotics. Through my own independent initiative, I also teach students how satellites work and how to build them. Alongside this, I run DelX 3D, a 3D-printing venture that turns technical concepts into practical prototypes and products.</p>
+<p>I believe engineering is not simply about building machines. It is about solving meaningful problems, challenging limitations and making technology accessible. My long-term ambition is to contribute to aerospace engineering, intelligent robotic systems and space exploration, while inspiring the next generation of engineers in Bangladesh and beyond.</p></div></div>
 <div class="now"><div><h3>Building now</h3><p class="dim">The power and sensor boards for Del-X.</p></div><div><h3>Latest release</h3><p class="dim">EasyLora 1.1.0, in the Arduino Library Manager.</p></div><div><h3>Planning next</h3><p class="dim">A degree in aerospace engineering.</p></div></div>
 </div></section>
 
 <section id="satellite" data-nav="satellite"><div class="wrap">
-<div class="intro"><h2>Del-X is a CubeSat you can take apart</h2>
-<p class="dim">This is the real CAD model of the frame, with an early flight board inside. Drag it to look around, and move the slider to take it apart.</p></div>
-<div class="stage">
-<div><div id="viewer" role="img" aria-label="Interactive 3D model of the Del-X CubeSat frame and flight board"><img src="delx-poster.webp" width="1128" height="893" loading="lazy" alt=""></div>
-<div class="pull dim"><input id="apart" type="range" min="0" max="100" value="0" aria-label="Take the satellite apart"><div class="ends" aria-hidden="true"><span>Assembled</span><span>Taken apart</span></div></div></div>
-<dl class="spec">
+<div class="intro"><h2>Take Del-X apart, down to the screws</h2>
+<p class="dim">Move the slider, or drag across the picture, to open the satellite and see every part inside.</p></div>
+<canvas id="apart-view" class="shot" width="1280" height="720" role="img" aria-label="Del-X CubeSat opening into its frame, two circuit boards, battery and antennas"></canvas>
+<div class="pull dim"><input id="apart" type="range" min="0" max="27" value="0" aria-label="Take the satellite apart"><div class="ends" aria-hidden="true"><span>Assembled</span><span>Taken apart</span></div></div>
+<dl class="spec row">
 <div><dt>Frame</dt><dd>100 × 100 × 113.5 mm</dd></div>
-<div><dt>Computer</dt><dd>STM32F411 Black Pill</dd></div>
-<div><dt>Radio</dt><dd>LoRa SX1278, 433 MHz</dd></div>
-<div><dt>Sensors</dt><dd>Motion, GPS, climate, light, UV, carbon monoxide</dd></div>
-<div><dt>Power</dt><dd>7.4 V battery with voltage and current sensing</dd></div>
-</dl></div>
-
-<figure class="gap"><img class="shot" src="delx-assembly-poster.webp" width="1440" height="810" loading="lazy" alt="Labelled exploded view of the Del-X CubeSat showing antennas, sensor board, power board and battery"><figcaption>What is inside Del-X.</figcaption></figure>
-<h3 class="gap how">How it goes together</h3>
+<div><dt>Computer</dt><dd>STM32F411</dd></div>
+<div><dt>Radio</dt><dd>LoRa, 433 MHz</dd></div>
+<div><dt>Power</dt><dd>7.4 V battery</dd></div>
+<div><dt>Sensors</dt><dd>Motion, GPS, climate, light, UV, gas</dd></div>
+</dl>
+<h3 class="gap how">Assembly, step by step</h3>
 <ol class="steps">
-<li><img src="delx-step-parts.webp" width="900" height="600" loading="lazy" alt="All parts of the Del-X CubeSat laid out before assembly"><p>Every part, laid out</p></li>
-<li><img src="delx-step-battery.webp" width="900" height="600" loading="lazy" alt="Battery in the Del-X bottom frame"><p>The battery sits in the bottom frame</p></li>
-<li><img src="delx-step-power.webp" width="900" height="600" loading="lazy" alt="Del-X power board mounted above the battery"><p>The power board goes above it</p></li>
-<li><img src="delx-step-sensors.webp" width="900" height="600" loading="lazy" alt="Del-X sensor board stacked on the power board"><p>The sensor board plugs in on top</p></li>
-<li><img src="delx-step-plates.webp" width="900" height="600" loading="lazy" alt="Orange side plates holding the Del-X frame together"><p>Side plates lock the stack together</p></li>
-<li><img src="delx-step-closed.webp" width="900" height="600" loading="lazy" alt="Closed Del-X CubeSat with folded antennas"><p>Walls and antennas close it up</p></li>
+<li><img src="assembly-01.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: every part, laid out"><p>Every part, laid out</p></li>
+<li><img src="assembly-02.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the bare power board"><p>The bare power board</p></li>
+<li><img src="assembly-03.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: regulators, capacitors and connectors go on"><p>Regulators, capacitors and connectors go on</p></li>
+<li><img src="assembly-04.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the STM32 and LoRa radio go on the sensor board"><p>The STM32 and LoRa radio go on the sensor board</p></li>
+<li><img src="assembly-05.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: GPS, motion, light, UV and gas sensors follow"><p>GPS, motion, light, UV and gas sensors follow</p></li>
+<li><img src="assembly-06.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: brass spacers stand on the bottom frame"><p>Brass spacers stand on the bottom frame</p></li>
+<li><img src="assembly-07.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the battery slides between them"><p>The battery slides between them</p></li>
+<li><img src="assembly-08.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the power board sits above the battery"><p>The power board sits above the battery</p></li>
+<li><img src="assembly-09.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the sensor board plugs in on top"><p>The sensor board plugs in on top</p></li>
+<li><img src="assembly-10.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: side plates hold the stack"><p>Side plates hold the stack</p></li>
+<li><img src="assembly-11.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the top frame and walls are screwed on"><p>The top frame and walls are screwed on</p></li>
+<li><img src="assembly-12.webp" width="900" height="600" loading="lazy" alt="Del-X CubeSat assembly: the antennas fold around the top"><p>The antennas fold around the top</p></li>
 </ol>
-<p class="dim">These pictures are 3D renders.</p>
+<p class="dim">Pictures are 3D renders of the design.</p>
 </div></section>
 
 <section id="projects" data-nav="projects"><div class="wrap"><h2>Projects</h2>
@@ -277,7 +282,7 @@ send("Hello");</code></pre><div><h3>EasyLora</h3><p class="dim">An Arduino libra
 <section id="skills" data-nav="skills"><div class="wrap"><h2>Skills, and where I used them</h2><div class="skills"><div><h3>Satellites and radio</h3><p class="dim">Telemetry, LoRa, GPS, ground stations, sensor integration</p><p class="used"><button type="button" data-open="delx">Del-X</button><button type="button" data-open="favsat">FavSat 1.0</button></p></div><div><h3>Embedded systems</h3><p class="dim">STM32, Arduino, ESP32, embedded C and C++</p><p class="used"><button type="button" data-open="delx">Del-X</button><button type="button" data-open="easylora">EasyLora</button></p></div><div><h3>Design and making</h3><p class="dim">Autodesk Fusion, EasyEDA, PCB layout, 3D printing, prototyping</p><p class="used"><button type="button" data-open="delx">Del-X</button><button type="button" data-open="print">DelX 3D</button></p></div><div><h3>Software</h3><p class="dim">Processing, live dashboards, Arduino libraries, GitHub</p><p class="used"><button type="button" data-open="mission">Mission Control</button><button type="button" data-open="easylora">EasyLora</button></p></div></div></div></section>
 
 <section id="experience" data-nav="experience"><div class="wrap life">
-<div><h2>Experience</h2><div class="log"><div><h3>Mentor</h3><p class="dim">Bangladesh Robot Olympiad international team</p></div><div><h3>Student satellite trainer</h3><p class="dim">Bangladesh Robot Olympiad</p></div><div><h3>Robotics trainer</h3><p class="dim">Teaching robotics to children</p></div><div><h3>Founder</h3><p class="dim">DelX 3D</p></div></div></div>
+<div><h2>Experience</h2><div class="log"><div><h3>Mentor</h3><p class="dim">Bangladesh Robot Olympiad international team</p></div><div><h3>Satellite educator</h3><p class="dim">My own independent initiative, teaching students satellite technology</p></div><div><h3>Robotics trainer</h3><p class="dim">Teaching robotics to children</p></div><div><h3>Founder</h3><p class="dim">DelX 3D</p></div></div></div>
 <div><h2>Education</h2><div class="log"><div><h3>Higher Secondary Certificate, 2026</h3><p class="dim">Government Ananda Mohan College, Mymensingh<br>GPA 5.00 out of 5.00</p></div><div><h3>Secondary school</h3><p class="dim">Uchakhila Higher Secondary School</p></div></div></div>
 </div></section>
 </main>
@@ -295,9 +300,14 @@ send("Hello");</code></pre><div><h3>EasyLora</h3><p class="dim">An Arduino libra
 }</code></pre><h3>Works with</h3><p>The RA-02 (SX1278) radio on Arduino Uno and Nano, STM32 and ESP32. It is listed in the Arduino Library Manager. Version 1.1.0 passes its tests on simulated radios, and tests on real modules come next.</p><p><a href="https://github.com/Abdullah-Titu/EasyLora_By_T2">See EasyLora on GitHub</a></p></div></dialog>
 <dialog id="d-print" aria-labelledby="t-print"><div class="bar"><span class="dim">Project</span><button type="button" data-close>Close</button></div><div class="detail"><h2 id="t-print">DelX 3D</h2><p>I run DelX 3D, a 3D printing and prototyping service that turns ideas into working parts.</p><img src="delx-3d-printer.webp" width="1200" height="800" loading="lazy" alt="3D printer making a black wheel at DelX 3D"><p class="dim">A wheel partway through printing.</p><img src="delx-3d-printed-frame.webp" width="1000" height="667" loading="lazy" alt="3D-printed CubeSat frame"><p class="dim">An early printed CubeSat frame.</p></div></dialog>
 <script>
-(()=>{const v=document.getElementById('viewer');let done=0;
-const go=()=>{if(done++)return;const s=document.createElement('script');s.src='model.js';document.body.append(s)};
-'IntersectionObserver'in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'80px'}).observe(v):go();
+(()=>{const v=document.getElementById('apart-view'),x=v.getContext('2d'),s=document.getElementById('apart'),N=28,im=[];let on=0,moved=0;
+const show=()=>{let k=+s.value;while(k>0&&!(im[k]&&im[k].complete&&im[k].naturalWidth))k--;if(im[k]&&im[k].naturalWidth)x.drawImage(im[k],0,0,1280,720)};
+const F=[...Array(N)].map((_,i)=>'apart/'+String(i).padStart(2,'0')+'.webp');
+const go=()=>{if(on++)return;let c=0;F.forEach((u,i)=>{const m=im[i]=new Image();m.onload=()=>{c++;show();if(c==N){v.dataset.ready=1;play()}};m.src=u})};
+const play=()=>{if(moved||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const o=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;o.disconnect();let t0;requestAnimationFrame(function f(t){if(moved)return;t0=t0||t;const p=Math.min(1,(t-t0)/2600);s.value=Math.round((1-Math.pow(1-p,2))*(N-1));show();if(p<1)requestAnimationFrame(f)})},{threshold:.6});o.observe(v)};
+s.addEventListener('input',()=>{moved=1;show()});
+let d=null;v.addEventListener('pointerdown',e=>{moved=1;d=[e.clientX,+s.value];v.setPointerCapture(e.pointerId)});v.addEventListener('pointermove',e=>{if(!d)return;s.value=d[1]+(e.clientX-d[0])/v.clientWidth*N*1.4;show()});['pointerup','pointercancel'].forEach(n=>v.addEventListener(n,()=>d=null));
+'IntersectionObserver'in window?new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();go()}},{rootMargin:'200px'}).observe(v):go();
 const l=[...document.querySelectorAll('header nav a')];
 if('IntersectionObserver'in window){const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)l.forEach(a=>a.hash=='#'+x.target.dataset.nav?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-45% 0px -50%'});
 document.querySelectorAll('[data-nav]').forEach(n=>o.observe(n))}
