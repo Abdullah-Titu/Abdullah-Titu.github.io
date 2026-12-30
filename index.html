@@ -168,7 +168,9 @@ dialog::backdrop{background:rgba(4,8,14,.7)}
 .life .log{margin-top:28px}
 .life .log>div{display:block;padding:20px 0}
 .life h3+p{margin-top:4px}
-.train{border-radius:8px;margin-top:16px}
+.oth{margin-top:16px}
+.oth2{margin-top:36px;gap:24px}
+.oth2 img{border-radius:8px}
 #awards{border-bottom:1px solid var(--line)}
 .gap{margin-top:64px}
 .how{font-size:1.6rem}
@@ -179,7 +181,7 @@ dialog::backdrop{background:rgba(4,8,14,.7)}
 .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;margin:26px 0 22px}
 .steps img{border-radius:8px}
 .steps p{margin-top:10px}
-@media(max-width:980px){
+@media(max-width:1080px){
 #menu{display:grid}
 header .home{display:block!important}
 header .wrap nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 24px 16px;width:auto}
@@ -201,7 +203,7 @@ header nav a[aria-current]{color:var(--blue)}
 <body>
 <header><div class="wrap">
 <a class="home" href="#top">Abdullah Titu</a>
-<div class="tools"><nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#satellite">Satellite</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="tools"><nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#satellite">Satellite</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#others">Others</a><a href="#contact">Contact</a></nav>
 <button class="icon" id="theme" type="button" aria-label="Switch between dark and light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg></button>
 <button class="icon" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </div></header>
@@ -287,7 +289,13 @@ send("Hello");</code></pre><div><h3>EasyLora</h3><p class="dim">An Arduino libra
 
 <section id="experience" data-nav="experience"><div class="wrap life">
 <div><h2>Experience</h2><div class="log"><div><h3>Mentor</h3><p class="dim">Bangladesh Robot Olympiad international team</p></div><div><h3>Satellite educator</h3><p class="dim">My own independent initiative, teaching students satellite technology</p></div><div><h3>Robotics trainer</h3><p class="dim">Teaching robotics to children</p></div><div><h3>Founder</h3><p class="dim">DelX 3D</p></div></div></div>
-<div><h2>Education</h2><div class="log"><div><h3>Higher Secondary Certificate, 2026</h3><p class="dim">Government Ananda Mohan College, Mymensingh<br>GPA 5.00 out of 5.00</p></div><div><h3>Secondary school</h3><p class="dim">Uchakhila Higher Secondary School</p></div><div><h3>Training in 3D printing, entrepreneurship and Raspberry Pi</h3><p class="dim">University of Dhaka, with KOICA (Korea International Cooperation Agency)</p><img class="train" src="du-koica-training.webp" width="1100" height="733" loading="lazy" alt="Mohammad Abdullah Al Titu at the University of Dhaka and KOICA training"></div></div></div>
+<div><h2>Education</h2><div class="log"><div><h3>Higher Secondary Certificate, 2026</h3><p class="dim">Government Ananda Mohan College, Mymensingh<br>GPA 5.00 out of 5.00</p></div><div><h3>Secondary school</h3><p class="dim">Uchakhila Higher Secondary School</p></div></div></div>
+</div></section>
+
+<section id="others" data-nav="others"><div class="wrap">
+<div class="intro"><div><h2>Others</h2><h3 class="oth">Training in 3D printing, entrepreneurship and Raspberry Pi</h3></div>
+<p class="dim">A 3-day program of 8 hours a day at the University of Dhaka, arranged with KOICA, the Korea International Cooperation Agency. 29 August to 1 September 2026.</p></div>
+<div class="duo oth2"><img src="du-koica-workshop.webp" width="1100" height="733" loading="lazy" alt="Participants working on laptops and Raspberry Pi kits at the University of Dhaka and KOICA training"><img src="du-koica-training.webp" width="1100" height="733" loading="lazy" alt="Mohammad Abdullah Al Titu at the University of Dhaka and KOICA training"></div>
 </div></section>
 </main>
 <footer id="contact" data-nav="contact"><div class="wrap"><h2>Want to talk about satellites?</h2><div class="actions" style="margin:0"><a class="btn main" href="https://www.linkedin.com/in/abdullahtitu">Message me on LinkedIn</a><a class="btn" href="https://github.com/Abdullah-Titu">GitHub</a></div></div></footer>
