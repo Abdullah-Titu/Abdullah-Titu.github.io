@@ -58,7 +58,10 @@ nav{display:flex;gap:clamp(14px,2.4vw,34px)}
 .btn.main{background:var(--btn);border-color:var(--btn);color:#fff}
 .btn:hover{border-color:var(--blue);color:inherit}
 .btn.main:hover{color:#fff}
-.me{-webkit-mask-image:linear-gradient(#000 80%,transparent 99%);mask-image:linear-gradient(#000 80%,transparent 99%);align-self:end;max-width:488px;justify-self:center}
+.hero .wrap{position:relative}
+.hero .say{position:relative;z-index:1}
+:root:not([data-theme=light]) .hero{background:none}
+.hero .me{--m:linear-gradient(90deg,transparent 0,#000 24%,#000 80%,transparent 100%),linear-gradient(transparent 0,#000 14%);position:absolute;right:-90px;bottom:0;width:min(690px,60vw);max-width:none;height:auto;z-index:0;-webkit-mask:var(--m);mask:var(--m);-webkit-mask-composite:source-in;mask-composite:intersect}
 .proof{border-bottom:1px solid var(--line);background:var(--panel)}
 .proof .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
 .proof .wrap>div{padding:24px 28px 24px 0}
@@ -105,7 +108,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 .hero .wrap,.intro,.stage,.pair,.early,.boards,.awards .wrap,.work,.about{grid-template-columns:minmax(0,1fr)}
 .hero .wrap{min-height:0;gap:0}
 .say{padding:48px 0 32px}
-.me{max-width:400px}
+.hero .me{--m:linear-gradient(transparent 0,#000 16%);position:static;width:100vw;margin:-64px calc(50% - 50vw) 0}
 .proof .wrap{grid-template-columns:1fr}
 .proof .wrap>div,.proof .wrap>div+div{padding:18px 0;border-left:0}
 .proof .wrap>div+div{border-top:1px solid var(--line)}
@@ -118,7 +121,8 @@ header .wrap nav{width:100%;justify-content:space-between}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-:root[data-theme=light] .me{filter:none}
+:root[data-theme=light] .hero .me{filter:none;-webkit-mask:none;mask:none;right:40px;bottom:48px;width:min(480px,40vw);border-radius:8px;z-index:0}
+@media(max-width:860px){:root[data-theme=light] .hero .me{width:100%;margin:32px 0}}
 :root[data-theme=light]{color-scheme:light;--bg:#f4f7fa;--panel:#fff;--line:#d3dce5;--ink:#111a26;--dim:#52616f;--soft:#354352;--blue:#14679f;--glow:#a9d2ee;--glow2:rgba(169,210,238,.4);--bar:rgba(244,247,250,.95)}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 .tools{display:flex;align-items:center;gap:20px}
@@ -219,7 +223,7 @@ header nav a[aria-current]{color:var(--blue)}
 <p class="lead">NanoSat developer and 3D printing expert in Bangladesh. I design small satellites, build them, and write the software that tracks them. I also go by Abdullah Titu.</p>
 <div class="actions"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/Abdullah-Titu" rel="me">GitHub</a><a class="btn" href="https://www.linkedin.com/in/abdullahtitu" rel="me">LinkedIn</a></div>
 </div>
-<img class="me" fetchpriority="high" src="portrait-v4.webp" srcset="portrait-v4-560.webp 560w, portrait-v4.webp 804w" sizes="(max-width:860px) 400px, 488px" width="804" height="1098" alt="Mohammad Abdullah Al Titu (Abdullah Titu), NanoSat developer from Bangladesh">
+<img class="me" fetchpriority="high" src="portrait-studio.webp" srcset="portrait-studio-800.webp 800w, portrait-studio.webp 1237w" sizes="(max-width:860px) 100vw, 760px" width="1237" height="1237" alt="Mohammad Abdullah Al Titu (Abdullah Titu), NanoSat developer from Bangladesh">
 </div></div>
 <div class="proof"><div class="wrap">
 <div><p class="big">International gold, 2025</p><p class="dim">International Robot Olympiad, Australia</p></div>
