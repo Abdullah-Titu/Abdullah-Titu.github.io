@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://abdullah-titu.github.io/mohammad-abdullah-al-titu.jpg">
 <meta property="og:url" content="https://abdullah-titu.github.io/">
 <meta name="robots" content="max-image-preview:large">
-<meta name="theme-color" content="#0a0f18">
+<meta name="theme-color" content="#16171b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 3l26 26M29 3L3 29' stroke='%23dfe7f0' stroke-width='3'/%3E%3Crect x='9' y='9' width='14' height='14' fill='%232a8fd0'/%3E%3C/svg%3E">
 <script>try{if(localStorage.theme=="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 <link rel="preload" href="saira.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,16 +21,19 @@
 </script>
 <style>
 @font-face{font-family:Saira;src:url(saira.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--soft:#cbd6e2;--glow:#17476b;--glow2:rgba(23,71,107,.35);--bar:rgba(10,15,24,.94);--link:#4aa8e8;--bg:#0a0f18;--panel:#101826;--line:#233044;--ink:#eef3f8;--dim:#a3b2c4;--blue:#4aa8e8;--btn:#1a72ad}
+:root{color-scheme:dark;--soft:#d3d7de;--glow:#4b505d;--glow2:rgba(75,80,93,.42);--bar:rgba(20,21,25,.95);--link:#4aa8e8;--bg:#16171b;--panel:rgba(42,44,52,.62);--line:#3a3d47;--ink:#eef3f8;--dim:#b4bac5;--blue:#4aa8e8;--btn:#1a72ad}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 Saira,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);isolation:isolate;font:400 1.0625rem/1.65 Saira,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
 a{color:inherit;text-decoration-color:var(--blue);text-underline-offset:5px}
 a:hover{color:var(--blue)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
 img{display:block;width:100%;height:auto}
 h1,h2,h3,p,dl,dd,ol,figure,pre{margin:0;padding:0}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:#16171b url(backdrop.webp) center/cover}
+:root[data-theme=light] body:before{background:var(--bg)}
 h1{font-weight:500;font-size:clamp(2.6rem,5.2vw,4.4rem);line-height:1.04;letter-spacing:-.022em}
 h2{font-weight:500;font-size:clamp(1.9rem,3.5vw,2.9rem);line-height:1.12;letter-spacing:-.018em;text-wrap:balance}
 h3{font-weight:500;font-size:1.22rem;line-height:1.35}
@@ -48,11 +51,11 @@ nav{display:flex;gap:clamp(14px,2.4vw,34px)}
 .say{align-self:center;padding:56px 0}
 .lead{margin-top:26px;font-size:clamp(1.12rem,1.5vw,1.3rem);line-height:1.55;color:var(--soft);max-width:33em}
 .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.btn{text-decoration:none;font-weight:500;padding:12px 24px;border-radius:6px;border:1px solid var(--line)}
+.btn{text-decoration:none;font-weight:500;padding:12px 24px;border-radius:6px;border:1px solid color-mix(in srgb,var(--ink) 26%,transparent)}
 .btn.main{background:var(--btn);border-color:var(--btn);color:#fff}
 .btn:hover{border-color:var(--blue);color:inherit}
 .btn.main:hover{color:#fff}
-.me{-webkit-mask-image:linear-gradient(#000 72%,transparent 99%);mask-image:linear-gradient(#000 72%,transparent 99%);align-self:end;max-width:600px;justify-self:center}
+.me{-webkit-mask-image:linear-gradient(#000 80%,transparent 99%);mask-image:linear-gradient(#000 80%,transparent 99%);align-self:end;max-width:488px;justify-self:center}
 .proof{border-bottom:1px solid var(--line);background:var(--panel)}
 .proof .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
 .proof .wrap>div{padding:24px 28px 24px 0}
@@ -142,7 +145,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .card.lead-card img{height:100%;aspect-ratio:16/9}
 .card.lead-card>div{justify-content:center;flex:none}
 .card.lead-card button{margin-top:8px}
-.code{aspect-ratio:3/2;border:0;border-bottom:1px solid var(--line);border-radius:0;display:grid;align-content:center;font-size:clamp(.95rem,1.5vw,1.2rem);background:#0d1522;color:#dfe8f2;padding:28px 36px}
+.code{aspect-ratio:3/2;border:0;border-bottom:1px solid var(--line);border-radius:0;display:grid;align-content:center;font-size:clamp(.95rem,1.5vw,1.2rem);background:#1b1c21;color:#dfe8f2;padding:28px 36px}
 .code b{color:#4aa8e8}
 dialog{width:min(900px,100%);max-width:100%;height:100dvh;max-height:none;margin:0 0 0 auto;padding:0;border:0;border-left:1px solid var(--line);background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(4,8,14,.7)}
@@ -208,7 +211,7 @@ header nav a[aria-current]{color:var(--blue)}
 <p class="lead">NanoSat developer and 3D printing expert in Bangladesh. I design small satellites, build them, and write the software that tracks them. I also go by Abdullah Titu.</p>
 <div class="actions"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/Abdullah-Titu" rel="me">GitHub</a><a class="btn" href="https://www.linkedin.com/in/abdullahtitu" rel="me">LinkedIn</a></div>
 </div>
-<img class="me" fetchpriority="high" src="portrait-v3.webp" srcset="portrait-v3-560.webp 560w, portrait-v3.webp 1085w" sizes="(max-width:860px) 400px, 540px" width="1085" height="1400" alt="Mohammad Abdullah Al Titu (Abdullah Titu), NanoSat developer from Bangladesh">
+<img class="me" fetchpriority="high" src="portrait-v4.webp" srcset="portrait-v4-560.webp 560w, portrait-v4.webp 804w" sizes="(max-width:860px) 400px, 488px" width="804" height="1098" alt="Mohammad Abdullah Al Titu (Abdullah Titu), NanoSat developer from Bangladesh">
 </div></div>
 <div class="proof"><div class="wrap">
 <div><p class="big">International gold, 2025</p><p class="dim">International Robot Olympiad, Australia</p></div>
