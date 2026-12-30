@@ -90,12 +90,13 @@ input[type=range]{width:100%;margin:8px 0 0;accent-color:var(--blue);height:28px
 .print{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
 pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:28px;overflow-x:auto;font:400 1rem/1.7 ui-monospace,Consolas,Menlo,monospace}
 pre b{color:var(--blue);font-weight:400}
-.about{max-width:900px}
-.about p{margin-top:20px;font-size:1.15rem}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:24px 72px;align-items:start}
+.about p{margin-top:18px;max-width:62ch;color:#cbd6e2}
+.about .first{margin-top:0;font-size:1.3rem;line-height:1.5;color:var(--ink)}
 footer{border-top:1px solid var(--line);padding-block:56px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
 @media(max-width:860px){
-.hero .wrap,.intro,.stage,.pair,.early,.awards .wrap,.work{grid-template-columns:minmax(0,1fr)}
+.hero .wrap,.intro,.stage,.pair,.early,.awards .wrap,.work,.about{grid-template-columns:minmax(0,1fr)}
 .hero .wrap{min-height:0;gap:0}
 .say{padding:48px 0 32px}
 .me{max-width:400px}
@@ -196,8 +197,10 @@ header .wrap nav{width:100%;justify-content:space-between}
 </div></section>
 
 <section id="about" data-nav="about"><div class="wrap"><div class="about"><h2>My first Arduino was a prize</h2>
-<p>I grew up in a village in Bangladesh and won my first Arduino Uno in a competition. I taught myself electronics and programming from there. When I had no 3D printer for a robot chassis, I cut one from PVC board.</p>
-<p>Now I mentor the Bangladesh Robot Olympiad international team, train students in satellite learning, and teach robotics to children. I studied at Government Ananda Mohan College, Mymensingh.</p></div></div></section>
+<div><p class="first">I grew up in a village in Bangladesh, where robotics labs were out of reach. I won my first Arduino Uno in a competition, then taught myself electronics, programming and mechanical design.</p>
+<p>I learned to build with whatever I had. When I had no 3D printer for a robot chassis, I cut one from PVC board. Later I moved on to satellites. FavSat grew into Del-X, a CubeSat prototype that fits a computer, radio, navigation and environmental sensors into a frame 100 mm wide.</p>
+<p>I mentor the Bangladesh Robot Olympiad international team and teach students robotics, programming and space technology. I also run DelX 3D, where I turn ideas into working prototypes. I studied at Government Ananda Mohan College, Mymensingh.</p>
+<p>I want to work in aerospace engineering, on spacecraft and intelligent robots, and make that path easier for students who start where I did.</p></div></div></div></section>
 </main>
 <footer><div class="wrap"><p>Mohammad Abdullah Al Titu, Bangladesh</p><nav aria-label="Profiles"><a href="https://www.linkedin.com/in/abdullahtitu">LinkedIn</a><a href="https://github.com/Abdullah-Titu">GitHub</a></nav></div></footer>
 <script>
